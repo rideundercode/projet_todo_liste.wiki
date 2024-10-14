@@ -1,0 +1,1 @@
+Cette application web permet de créer, suivre, et organiser des tâches de manière simple et efficace. Conçue avec une architecture front-back moderne, l'application offre une gestion des tâches avec des fonctionnalités supplémentaires comme le tri, le filtrage, et la gestion des statuts.
